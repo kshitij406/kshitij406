@@ -84,7 +84,7 @@ corporate site with an ERP catalogue sync. Both Next.js and Sanity CMS.
 | **Winner, Finnovate Hackathon 2026** | Team lead of five. Built FraudLens AI. |
 | **Judge's Choice, Build with Gemma** | Team lead of five. Built BlueNet: Ocean Watch. |
 | **5th of 10 finalists, Huawei Tech Arena UK 2026** | Team of two. Built an AI agent that plays a 48-month career simulation. |
-| **2nd Place, University of Mauritius Hackathon** | Computer vision project that detects early signs of drug addiction. |
+| **2nd Place, Game of Code 2026** | 12-hour hackathon in Mauritius, 54 teams. Team lead of four. Built Towards Recovery, a private first check for addiction that a counsellor reviews. |
 | **1st Runner-Up, Middlesex Speed Coding 2026** | 6 of 13 sequential problems, equal to the best of any team. |
 | **Oracle Academy** | Database Foundations certificate. |
 
